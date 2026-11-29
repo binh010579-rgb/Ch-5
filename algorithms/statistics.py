@@ -17,19 +17,14 @@ def calculate_stats(values):
 
 def analyze_fanout(tree, depths):
     fanout = get_fanout(tree)
-
     grouped = group_fanout_by_level(fanout, depths)
-
     by_level = []
 
     for level, values in grouped.items():
-
         stats = calculate_stats(values)
-
         by_level.append({"level": level, "count": stats["count"], "mean": stats["mean"], "std": stats["std"], "min": stats["min"], "max": stats["max"]})
 
     overall = calculate_stats(fanout.values())
-
     ranking = []
 
     for node_id, child_count in fanout.items():
