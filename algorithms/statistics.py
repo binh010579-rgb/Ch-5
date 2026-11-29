@@ -1,6 +1,5 @@
 from algorithms.fanout import (get_fanout, group_fanout_by_level)
 
-
 def calculate_stats(values):
     values = list(values)
     n = len(values)
