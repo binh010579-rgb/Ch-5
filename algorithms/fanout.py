@@ -10,17 +10,12 @@ def get_fanout(tree):
 
 def group_fanout_by_level(fanout, depths):
     grouped = {}
-
     for node_id, child_count in fanout.items():
-
         if node_id not in depths:
             raise ValueError(f"Không tìm thấy tầng của đỉnh: {node_id}")
-
         level = depths[node_id]
-
         if level not in grouped:
             grouped[level] = []
-
         grouped[level].append(child_count)
 
     return dict(sorted(grouped.items()))
