@@ -1,7 +1,7 @@
 """TV2 - Phân loại lá / đỉnh trong và đếm theo tầng."""
 from algorithms.bfs import bfs_with_depths
 
-
+# phân loại đỉnh lá, đỉnh trong
 def classify_nodes(tree, nodes=None):
     """Trả về (leaves, internal_nodes).
 
