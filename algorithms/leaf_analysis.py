@@ -12,8 +12,8 @@ def classify_nodes(tree, nodes=None):
         nodes = tree.keys()
     leaves, internal = [], []
     for n in nodes:
-        if len(tree.get(n, [])) == 0:
-            leaves.append(n)
+        if not tree.get(n, []):
+        leaves.append(n)
         else:
             internal.append(n)
     return leaves, internal
